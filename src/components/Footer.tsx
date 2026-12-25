@@ -26,9 +26,6 @@ export function Footer() {
           {/* Brand Column */}
           <div className="lg:col-span-4">
             <BrandLogo variant="light" showSubtitle={false} />
-            <p className="mt-3 text-sm font-medium tracking-wide text-aqua">
-              {siteConfig.servicesTagline}
-            </p>
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-slate-300">
               {siteConfig.tagline} Practical workmanship for residential and
               commercial plumbing, tile grouting, and bathroom transformations.

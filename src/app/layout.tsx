@@ -70,6 +70,11 @@ export const metadata: Metadata = {
     index: true,
     follow: true,
   },
+  icons: {
+    icon: "/images/logo-icon.png",
+    shortcut: "/images/logo-icon.png",
+    apple: "/images/logo-icon.png",
+  },
 };
 
 const localBusinessSchema = {
@@ -81,6 +86,7 @@ const localBusinessSchema = {
   telephone: siteConfig.contact.phoneHref,
   email: siteConfig.contact.email,
   image: `${siteConfig.siteUrl}/images/hero-renovation.webp`,
+  logo: `${siteConfig.siteUrl}/images/logo.png`,
   address: {
     "@type": "PostalAddress",
     streetAddress: siteConfig.contact.address,
