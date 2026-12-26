@@ -430,6 +430,42 @@ export type GalleryItem = {
 
 export const galleryItems: GalleryItem[] = [
   {
+    id: "r1",
+    title: "Apartment Water Meter Manifold",
+    category: "Plumbing",
+    description: "Real site installation of a 4-line CPVC distribution manifold with individual water meters and ball valves.",
+    image: "/images/project-water-meter-manifold.webp",
+    alt: "Four-line CPVC apartment water meter manifold with brass fittings and red shut-off valves installed on terrace",
+    tag: "Real Site Photo",
+  },
+  {
+    id: "r2",
+    title: "CPVC Pipeline & Valve Assembly",
+    category: "Plumbing",
+    description: "On-site team assembling multi-flat CPVC supply lines, unions, and shut-off valves cleanly.",
+    image: "/images/project-cpvc-valve-assembly.webp",
+    alt: "Plumbing technicians assembling a four-line CPVC pipe manifold with red ball valves on site",
+    tag: "Real Site Photo",
+  },
+  {
+    id: "r3",
+    title: "Double Granite Counter Washbasin",
+    category: "Bathroom Renovation",
+    description: "Real site installation of dual undermount ceramic basins fitted cleanly into a black granite vanity counter.",
+    image: "/images/project-double-granite-basin.webp",
+    alt: "Dual undermount white washbasins installed cleanly inside a black granite countertop",
+    tag: "Real Site Photo",
+  },
+  {
+    id: "r4",
+    title: "Wall Mixer Inspection & Servicing",
+    category: "Plumbing",
+    description: "Close-up inspection of a chrome bathroom wall mixer and concealed hot/cold inlets for leak repair and servicing.",
+    image: "/images/project-wall-mixer-inspection.webp",
+    alt: "Chrome bathroom wall mixer inspected for seepage, joint sealing, and servicing",
+    tag: "Real Site Photo",
+  },
+  {
     id: "g1",
     title: "Luxury Walk-In Rain Shower",
     category: "Bathroom Interiors",
