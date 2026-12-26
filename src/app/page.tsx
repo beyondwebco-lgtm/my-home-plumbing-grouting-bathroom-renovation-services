@@ -15,6 +15,7 @@ import {
 } from "@/components/HomeSections";
 import { BathroomTransformationSection } from "@/components/BeforeAfterSlider";
 import { GallerySection } from "@/components/GallerySection";
+import { ProjectVideosSection } from "@/components/ProjectVideosSection";
 import { FaqAccordion } from "@/components/FaqAccordion";
 import { EnquiryForm } from "@/components/EnquiryForm";
 import { SectionHeading } from "@/components/MotionPrimitives";
@@ -55,6 +56,9 @@ export default function HomePage() {
 
       {/* How It Works */}
       <HowItWorksSection />
+
+      {/* Real Site Videos */}
+      <ProjectVideosSection background="surface" />
 
       {/* Projects & Gallery Preview */}
       <section

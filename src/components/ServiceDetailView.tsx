@@ -4,6 +4,7 @@ import { ArrowRight, CheckCircle2, Phone, MessageCircle } from "lucide-react";
 import { PageHeader } from "@/components/PageHeader";
 import { JsonLd } from "@/components/JsonLd";
 import { Reveal } from "@/components/MotionPrimitives";
+import { ProjectVideosSection } from "@/components/ProjectVideosSection";
 import { serviceCategories, type ServiceCategory } from "@/data/site-content";
 import { buildQuickWhatsAppUrl, getPhoneHref, siteConfig } from "@/config/site";
 
@@ -192,8 +193,24 @@ export function ServiceDetailView({ service }: { service: ServiceCategory }) {
         </div>
       </section>
 
+      {/* Real Site Videos (Plumbing Service) */}
+      {service.id === "plumbing" && (
+        <ProjectVideosSection
+          background="white"
+          eyebrow="Plumbing In Action"
+          title="Recent On-Site Plumbing Videos"
+          description="Watch our real site clips covering exterior pipeline repairs, washbasin installations, and live water flow testing."
+        />
+      )}
+
       {/* Related Services */}
-      <section className="bg-white py-16 sm:py-20">
+      <section
+        className={`py-16 sm:py-20 ${
+          service.id === "plumbing"
+            ? "border-t border-border-subtle bg-surface"
+            : "bg-white"
+        }`}
+      >
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <h2 className="font-heading text-2xl font-extrabold text-navy">
             Explore Our Other Services

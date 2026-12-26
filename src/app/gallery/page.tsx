@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { PageHeader } from "@/components/PageHeader";
 import { GallerySection } from "@/components/GallerySection";
+import { ProjectVideosSection } from "@/components/ProjectVideosSection";
 import { BathroomTransformationSection } from "@/components/BeforeAfterSlider";
 
 export const metadata: Metadata = {
@@ -24,6 +25,7 @@ export default function GalleryPage() {
           <GallerySection showAll={true} />
         </div>
       </section>
+      <ProjectVideosSection background="white" />
       <BathroomTransformationSection />
     </>
   );

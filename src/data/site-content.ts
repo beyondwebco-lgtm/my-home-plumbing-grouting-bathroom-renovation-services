@@ -627,3 +627,44 @@ export const enquiryServices = [
   "Waterproofing",
   "Other",
 ] as const;
+
+export type ProjectVideo = {
+  id: string;
+  title: string;
+  category: string;
+  duration: string;
+  description: string;
+  src: string;
+  poster: string;
+  posterAlt: string;
+  highlights: string[];
+};
+
+export const projectVideos: ProjectVideo[] = [
+  {
+    id: "exterior-high-rise-plumbing",
+    title: "Exterior Wall Pipeline & Drainage Work",
+    category: "Plumbing · On-Site Video",
+    duration: "0:33",
+    description:
+      "Real site footage of our technician working safely with rope access to inspect and repair exterior vertical plumbing and drainage pipelines on a multi-story building.",
+    src: "/videos/exterior-high-rise-plumbing.mp4",
+    poster: "/videos/exterior-high-rise-plumbing-poster.webp",
+    posterAlt:
+      "Technician secured by rope repairing exterior vertical plumbing pipes on a multi-story building wall",
+    highlights: ["Exterior Pipelines", "Leak & Joint Repair", "Multi-Story Access"],
+  },
+  {
+    id: "basin-drain-installation",
+    title: "Washbasin Installation & Flow Check",
+    category: "Plumbing · On-Site Video",
+    duration: "0:36",
+    description:
+      "Walkthrough of newly fitted wall-mounted washbasins, concealed and exposed drain connections, supply valves, and a live running-water test to verify smooth drainage and leak-free joints.",
+    src: "/videos/basin-drain-installation.mp4",
+    poster: "/videos/basin-drain-installation-poster.webp",
+    posterAlt:
+      "Newly installed ceramic washbasin with running water flow test verifying proper drainage and faucet installation",
+    highlights: ["Washbasin Mounting", "Waste & Supply Lines", "Live Flow Test"],
+  },
+];
