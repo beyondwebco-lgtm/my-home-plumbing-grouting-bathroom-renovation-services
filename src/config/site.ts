@@ -14,7 +14,7 @@ export const siteConfig = {
     whatsappDisplay: "+91 99127 30998",
     email: "[Add Email Address]",
     emailHref: "mailto:contact@example.com",
-    address: "[Add Business Address]",
+    address: "26/35, HMT Colony, MIYAPUR, Hyderabad, Telangana 500049",
     hours: "Mon – Sun: 8:00 AM – 8:00 PM (By Appointment)",
   },
   developerCredit: "Beyond Webco",

@@ -89,9 +89,13 @@ const localBusinessSchema = {
   logo: `${siteConfig.siteUrl}/images/logo.png`,
   address: {
     "@type": "PostalAddress",
-    streetAddress: siteConfig.contact.address,
+    streetAddress: "26/35, HMT Colony, MIYAPUR",
+    addressLocality: "Hyderabad",
+    addressRegion: "Telangana",
+    postalCode: "500049",
+    addressCountry: "IN",
   },
-  areaServed: "Residential and Commercial Properties",
+  areaServed: "Hyderabad, Telangana",
   hasOfferCatalog: {
     "@type": "OfferCatalog",
     name: "Home Maintenance and Bathroom Renovation Services",
