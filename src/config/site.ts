@@ -3,7 +3,7 @@ export const siteConfig = {
   brandShort: "My Home Plumbing",
   servicesTagline: "Plumbing | Grouting | Bathroom Renovation",
   tagline: "Reliable Solutions. Professional Service. Lasting Results.",
-  siteUrl: "https://myhomeplumbing.example",
+  siteUrl: "https://www.myhomeplumbingservices.com",
   description:
     "Professional plumbing, epoxy tile grouting, waterproofing, and complete bathroom renovation services in Miyapur, Kukatpally, Kondapur, Gachibowli, and across Hyderabad.",
   // Central contact configuration — update these placeholders with verified business details.

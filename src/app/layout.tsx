@@ -116,6 +116,7 @@ const localBusinessSchema = {
   name: siteConfig.brandShort,
   description: siteConfig.description,
   url: siteConfig.siteUrl,
+  sameAs: ["https://www.myhomeplumbingservices.org/"],
   telephone: siteConfig.contact.phoneHref,
   email: siteConfig.contact.email,
   image: `${siteConfig.siteUrl}/images/hero-renovation.webp`,
