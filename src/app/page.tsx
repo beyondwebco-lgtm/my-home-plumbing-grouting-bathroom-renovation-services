@@ -22,9 +22,9 @@ import { SectionHeading } from "@/components/MotionPrimitives";
 import { siteConfig } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: `${siteConfig.brandShort} | Plumbing, Epoxy Grouting & Bathroom Renovation`,
+  title: `${siteConfig.brandShort} | Plumber, Epoxy Grouting & Bathroom Renovation in Miyapur, Hyderabad`,
   description:
-    "Reliable plumbing services, epoxy tile grouting, bathroom waterproofing, and complete bathroom renovation for homes and commercial properties.",
+    "Trusted plumber in Miyapur, Hyderabad (500049) for water leakage repairs, CPVC pipelines, epoxy tile grouting, waterproofing, and complete bathroom renovation across Kukatpally, Kondapur, and Gachibowli.",
   alternates: {
     canonical: "/",
   },

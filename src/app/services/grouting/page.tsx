@@ -5,9 +5,16 @@ import { serviceCategories } from "@/data/site-content";
 const groutingService = serviceCategories.find((s) => s.id === "grouting")!;
 
 export const metadata: Metadata = {
-  title: "Tile Grouting & Epoxy Grouting Services",
+  title: "Tile Grouting & Epoxy Grouting in Miyapur, Hyderabad",
   description:
-    "Professional epoxy grouting, bathroom tile grouting, old grout removal, anti-fungal regrouting, and wet area sealing to protect tiled surfaces.",
+    "Professional epoxy grouting, bathroom tile grouting, old grout removal, anti-fungal regrouting, floor drain sealing, and wet area waterproofing across Miyapur & Hyderabad.",
+  keywords: [
+    "Epoxy grouting Miyapur",
+    "Epoxy tile grouting Hyderabad",
+    "Bathroom tile grouting Hyderabad",
+    "Anti-fungal grouting Hyderabad",
+    "Bathroom seepage sealing Miyapur",
+  ],
   alternates: { canonical: "/services/grouting/" },
 };
 

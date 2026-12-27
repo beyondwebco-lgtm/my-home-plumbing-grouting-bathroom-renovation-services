@@ -5,15 +5,15 @@ export const siteConfig = {
   tagline: "Reliable Solutions. Professional Service. Lasting Results.",
   siteUrl: "https://myhomeplumbing.example",
   description:
-    "Professional plumbing, epoxy tile grouting, waterproofing, and complete bathroom renovation services for residential and commercial properties.",
+    "Professional plumbing, epoxy tile grouting, waterproofing, and complete bathroom renovation services in Miyapur, Kukatpally, Kondapur, Gachibowli, and across Hyderabad.",
   // Central contact configuration — update these placeholders with verified business details.
   contact: {
     phoneDisplay: "+91 99127 30998",
     phoneHref: "+919912730998",
     whatsappNumber: "919912730998", // Digits only, including country code
     whatsappDisplay: "+91 99127 30998",
-    email: "[Add Email Address]",
-    emailHref: "mailto:contact@example.com",
+    email: "myhomeplumber01@gmail.com",
+    emailHref: "mailto:myhomeplumber01@gmail.com",
     address: "26/35, HMT Colony, MIYAPUR, Hyderabad, Telangana 500049",
     hours: "Mon – Sun: 8:00 AM – 8:00 PM (By Appointment)",
   },

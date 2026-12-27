@@ -7,9 +7,16 @@ const renovationService = serviceCategories.find(
 )!;
 
 export const metadata: Metadata = {
-  title: "Bathroom Renovation & Waterproofing Services",
+  title: "Bathroom Renovation & Waterproofing in Miyapur, Hyderabad",
   description:
-    "Complete bathroom renovation, remodeling, waterproofing, sanitaryware upgrades, tile replacement, and modern shower installations.",
+    "Complete bathroom renovation, remodeling, waterproofing, sanitaryware upgrades, tile replacement, and modern shower installations in Miyapur, Kukatpally, Kondapur & Hyderabad.",
+  keywords: [
+    "Bathroom renovation Miyapur",
+    "Bathroom remodeling Hyderabad",
+    "Bathroom waterproofing Hyderabad",
+    "Sanitaryware installation Hyderabad",
+    "Shower installation Miyapur",
+  ],
   alternates: { canonical: "/services/bathroom-renovation/" },
 };
 
